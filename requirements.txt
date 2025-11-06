@@ -1,0 +1,8 @@
+pandas
+numpy
+openpyxl
+sqlalchemy
+psycopg2-binary
+jupyterlab
+scikit-learn
+python-dotenv
