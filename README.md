@@ -20,7 +20,7 @@ The goal is to simulate a **Business Intelligence workflow** — from data extra
 2. **Transform** using Pandas
 3. **Load** into a star-schema (dimensions & facts)
 4. **Forecast** future sales using Linear Regression
-5. **Visualize** via Cube.js Playground or Superset (optional)
+5. **Visualize** the data into charts
 
 ---
 
